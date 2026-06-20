@@ -1,0 +1,35 @@
+==== Expense data ====
+
+Total_expenses: 1350.0
+Average_expense 337.5
+Highest_expense 1000.0
+Lowest_expense 100.00
+Total_categories: 2
+--------------------
+ID : 0
+Date : 2026-06-20
+title : Break Fast
+Amount : 100.0
+Category : food
+--------------------
+ID : 1
+Date : 2026-06-20
+title : Petrol
+Amount : 100.0
+Category : travel
+--------------------
+ID : 2
+Date : 2026-06-20
+title : Lunch
+Amount : 150.0
+Category : food
+--------------------
+ID : 3
+Date : 2026-06-20
+title : Petrol
+Amount : 1000.0
+Category : travel
+--------------------
+==== Category wise summary ====
+food : 250.0
+travel : 1100.0
